@@ -1,2 +1,2 @@
 all:
-	gcc -Wall main.c -o main
+	gcc -Wall stringfunc.c main.c -o main

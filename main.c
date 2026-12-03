@@ -14,7 +14,7 @@ int main(int argc, char *argv[])
 {
     if (argc < 2)
     {
-        fprintf(stderr, "Передано меньше 2 аргументов командной строки\n");
+        fprintf(stderr, "п÷п╣я─п╣п╢п╟п╫п╬ п╪п╣п╫я▄я┬п╣ 2 п╟я─пЁя┐п╪п╣п╫я┌п╬п╡ п╨п╬п╪п╟п╫п╢п╫п╬п╧ я│я┌я─п╬п╨п╦\n");
         help_message();
         return ERR_INVALID_ARGS;
     }
@@ -31,7 +31,7 @@ int main(int argc, char *argv[])
     {
         if (argc < 3)
         {
-            fprintf(stderr, "Передано меньше 3 аргументов командной строки\n");
+            fprintf(stderr, "п÷п╣я─п╣п╢п╟п╫п╬ п╪п╣п╫я▄я┬п╣ 3 п╟я─пЁя┐п╪п╣п╫я┌п╬п╡ п╨п╬п╪п╟п╫п╢п╫п╬п╧ я│я┌я─п╬п╨п╦\n");
             help_message();
             return ERR_INVALID_ARGS;
         }
@@ -41,7 +41,7 @@ int main(int argc, char *argv[])
         int word_count = count_word(text_buf, argv[2]);
 
         printf("command: ./main 2 %s < input.txt > output.txt\n", argv[2]);
-        printf("Слово %s встречается в тексте: %d раз\n", argv[2], word_count);
+        printf("п║п╩п╬п╡п╬ %s п╡я│я┌я─п╣я┤п╟п╣я┌я│я▐ п╡ я┌п╣п╨я│я┌п╣: %d я─п╟п╥\n", argv[2], word_count);
 
         return ERR_OK;
     }
@@ -57,7 +57,7 @@ int main(int argc, char *argv[])
         if (pairs)
         {
             printf("command: ./main 3 < input.txt > output.txt\n");
-            printf("Найдено пар базовых слов с заглавной буквы: %d\nСлово 1: %s\nСлово 2: %s\n", pairs, first_word, second_word);
+            printf("п²п╟п╧п╢п╣п╫п╬ п©п╟я─ п╠п╟п╥п╬п╡я▀я┘ я│п╩п╬п╡ я│ п╥п╟пЁп╩п╟п╡п╫п╬п╧ п╠я┐п╨п╡я▀: %d\nп║п╩п╬п╡п╬ 1: %s\nп║п╩п╬п╡п╬ 2: %s\n", pairs, first_word, second_word);
         }
 
         return ERR_OK;
@@ -78,7 +78,7 @@ int main(int argc, char *argv[])
     }
     else
     {
-        fprintf(stderr, "Такой аргумент командной строки не поддерживается");
+        fprintf(stderr, "п╒п╟п╨п╬п╧ п╟я─пЁя┐п╪п╣п╫я┌ п╨п╬п╪п╟п╫п╢п╫п╬п╧ я│я┌я─п╬п╨п╦ п╫п╣ п©п╬п╢п╢п╣я─п╤п╦п╡п╟п╣я┌я│я▐");
         return ERR_ROUTE_NOT_ALLOWED;
     }
 

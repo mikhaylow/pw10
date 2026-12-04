@@ -102,7 +102,7 @@ int str_len(char *str)
 /*
  * проверка буквы на регистр
  */
-static int is_capital_letter(char ch)
+int is_capital_letter(char ch)
 {
     unsigned c = (unsigned char)ch;
 
@@ -115,7 +115,7 @@ static int is_capital_letter(char ch)
 /*
  * пропуск разделителей в тексте
  */
-static int is_separator(char ch)
+int is_separator(char ch)
 {
     return (ch == ' ' || ch == '\t' || ch == '\n');
 }
@@ -176,8 +176,10 @@ int find_capitalized_pairs(char *buf, char *first_word, char *second_word)
     return pairs;
 }
 
-// проверка на гласную
-static int is_vowel(char ch)
+/*
+ * проверка на гласную
+ */ 
+int is_vowel(char ch)
 {
     unsigned char c = (unsigned char)ch;
     return (

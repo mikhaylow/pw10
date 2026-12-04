@@ -14,7 +14,6 @@ int main(int argc, char *argv[])
 {
     if (argc < 2)
     {
-        fprintf(stderr, "Передано меньше 2 аргументов командной строки\n");
         help_message();
         return ERR_INVALID_ARGS;
     }
@@ -31,7 +30,6 @@ int main(int argc, char *argv[])
     {
         if (argc < 3)
         {
-            fprintf(stderr, "Передано меньше 3 аргументов командной строки\n");
             help_message();
             return ERR_INVALID_ARGS;
         }
@@ -78,7 +76,6 @@ int main(int argc, char *argv[])
     }
     else
     {
-        fprintf(stderr, "Такой аргумент командной строки не поддерживается");
         return ERR_ROUTE_NOT_ALLOWED;
     }
 
